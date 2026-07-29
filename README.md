@@ -124,16 +124,14 @@ The app should now be running at `http://localhost:3000` (frontend) with the PHP
 
 | Home | Calendar | Smart Assistant |
 |---|---|---|
-| <img width="932" height="1018" alt="image" src="https://github.com/user-attachments/assets/3db7f320-0fee-4fba-9f15-c8679f9012b2" />
-| <img width="920" height="440" alt="image" src="https://github.com/user-attachments/assets/0a7e0f86-3b92-474c-ad45-f8a9bf3b1203" />
-| <img width="916" height="462" alt="image" src="https://github.com/user-attachments/assets/f293caf7-b775-431c-a9cb-e20af0cd3c2d" />
+| <img width="350" height="384" alt="image" src="https://github.com/user-attachments/assets/3db7f320-0fee-4fba-9f15-c8679f9012b2" />
+| <img width="350" height="167" alt="image" src="https://github.com/user-attachments/assets/0a7e0f86-3b92-474c-ad45-f8a9bf3b1203" />
+| <img width="350" height="177" alt="image" src="https://github.com/user-attachments/assets/f293caf7-b775-431c-a9cb-e20af0cd3c2d" />
 |
 
 | Articles | Community Forum | Profile |
 |---|---|---|
-| <img width="916" height="442" alt="image" src="https://github.com/user-attachments/assets/25939c57-190c-429a-9b9b-bb6a056f1509" />
-| <img width="716" height="506" alt="image" src="https://github.com/user-attachments/assets/2f5d3d4e-f247-48a2-9d15-7cd384c4bca1" />
-| <img width="910" height="952" alt="image" src="https://github.com/user-attachments/assets/d7bb5181-b689-4ab4-9fb5-fa25601c2347" />
+| <img width="350" height="169" alt="image" src="https://github.com/user-attachments/assets/25939c57-190c-429a-9b9b-bb6a056f1509" /> | <img width="350" height="247" alt="image" src="https://github.com/user-attachments/assets/2f5d3d4e-f247-48a2-9d15-7cd384c4bca1" /> | <img width="350" height="366" alt="image" src="https://github.com/user-attachments/assets/d7bb5181-b689-4ab4-9fb5-fa25601c2347" />
 |
 
 ---
